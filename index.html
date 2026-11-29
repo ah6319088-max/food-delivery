@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Food delivery website</title>
+    <!-- css file -->
+    <link rel="stylesheet" href="style.css">
+    <!-- google font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <!-- fontawesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+        integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+    <!-- header start -->
+    <header>
+        <nav class="navbar flex between wrapper">
+            <a href="#home" class="logo">Foodie.</a>
+            <!-- Desktop menu -->
+            <ul class="navlist flex between gap-3">
+                <li><a href="#home" data-en="Home" data-ar="الرئيسية">Home</a></li>
+                <li><a href="#menu" data-en="Menu" data-ar="القائمة">Menu</a></li>
+                <li><a href="#services" data-en="Services" data-ar="الخدمات">Services</a></li>
+                <li><a href="#about" data-en="About us" data-ar="من نحن">About us</a></li>
+                <li><a href="#contacts" data-en="Contacts" data-ar="تواصل معنا">Concats</a></li>
+            </ul>
+            <div class="desktop-action flex gap-2">
+
+                <a href="#" class="cart-icon">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-value">0</span>
+                </a>
+
+                <button type="button" class="btn language-toggle" id="language-toggle" data-en="العربية" data-ar="English">العربية</button>
+
+                <a href="#" class="btn" data-en="&nbsp; sign in" data-ar="&nbsp; تسجيل الدخول">
+                    &nbsp;
+                    sing in
+                    <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                </a>
+
+                <a href="#" class="humbrger">
+                    <i class="fa-solid fa-bars"></i>
+                </a>
+
+            </div>
+            <!-- Mobile menu -->
+
+            <ul class="mobile-menu">
+                <li><a href="#home" data-en="Home" data-ar="الرئيسية">Home</a></li>
+                <li><a href="#menu" data-en="Menu" data-ar="القائمة">Menu</a></li>
+                <li><a href="#services" data-en="Services" data-ar="الخدمات">Services</a></li>
+                <li><a href="#about" data-en="About us" data-ar="من نحن">About us</a></li>
+                <li><a href="#contacts" data-en="Contacts" data-ar="تواصل معنا">Concats</a></li>
+
+                <li class="mobile-actions">
+                    <a href="#" class="btn" data-en="&nbsp; sign in" data-ar="&nbsp; تسجيل الدخول">
+                        &nbsp;
+                        sign in
+                        <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                    </a>
+                    <button type="button" class="btn language-toggle" id="mobile-language-toggle" data-en="العربية" data-ar="English">العربية</button>
+                    <a href="#" class="cart-icon">
+                        <i class="fa-solid fa-bag-shopping"></i>
+                        <span class="cart-value">0</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <!-- hero section -->
+    <main>
+        <section id="home">
+            <div class="hero-section flex wrapper gap-4">
+                <div class="content">
+                    <h1 data-en="Enjoy Your Delicious Food" data-ar="استمتع بطعامك اللذيذ">
+                        Enjoy Your Delicious <span>Food</span>
+                    </h1>
+
+                        <p class="prgraph" data-en="We will fill your tummy with delicious&#10;food with fast delivery." data-ar="سنملأ معدتك بطعام لذيذ&#10;مع توصيل سريع.">
+                        We will fill your tummy with delicious<br>
+                        food with fast delivery.
+                    </p>
+
+                    <div class="flex gap-2">
+                        <a href="#" class="btn" data-en="Order now" data-ar="اطلب الآن">order Now</a>
+
+                        <a here="#" class="social-icon"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a here="#" class="social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a here="#" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+                        <a here="#" class="social-icon"><i class="fa-brands fa-google"></i></a>
+                    </div>
+                </div>
+
+                <div class="image-container">
+                    <img src="imgs/delivery-boy.png" alt="">
+                </div>
+
+            </div>
+            </div>
+        </section>
+
+        <!-- service section -->
+        <section id="services" class="service-items wrapper padding ">
+
+            <div class="title text-align">
+                <h5 data-en="Our Service" data-ar="خدماتنا">Our Service</h5>
+                <h2 data-en="How does it work?" data-ar="كيف يعمل؟">How does it work?</h2>
+            </div>
+
+
+            <div class="service-item ">
+                <div class="image-container align">
+                    <img src="imgs/easy-to-order.png" alt="">
+                    <h3 data-en="Easy to order" data-ar="سهولة الطلب">Easy to order</h3>
+                    <p data-en="You only need a few steps in ordering food" data-ar="تحتاج إلى خطوات قليلة فقط لطلب الطعام">You only need a few steps in ordering food</p>
+                </div>
+            </div>
+
+            <div class="service-item ">
+                <div class="image-container align">
+                    <img src="imgs/fast-delivery.png" alt="">
+                    <h3 data-en="Fast delivery" data-ar="توصيل سريع">fast delivery</h3>
+                    <p data-en="Delivery that is always on-time and even faster." data-ar="توصيل دائمًا في الوقت المحدد وبسرعة أكبر.">Delivery that is always on-time even faster.</p>
+                </div>
+            </div>
+
+            <div class="service-item ">
+                <div class="image-container align">
+                    <img src="imgs/best-quality.png" alt="">
+                    <h3 data-en="Best quality" data-ar="أفضل جودة">best quality</h3>
+                    <p data-en="We prioritize both speed and the highest quality." data-ar="نهتم بالسرعة والجودة العالية في آن واحد.">Not only fast for us in quality is also number one.</p>
+                </div>
+            </div>
+        </section>
+        <section id="menu">
+            <div class="title">
+                <h5 data-en="Our Menu" data-ar="قائمتنا">Our Menu</h5>
+                <h2 data-en="The Most popular" data-ar="الأكثر طلبًا">The Most popular</h2>
+            </div>
+
+
+            <div class="menu-items  padding">
+
+                <div class="menu-item">
+                    <div class="image ">
+                        <img src="imgs/burger.png" alt="">
+                        <h3 data-en="Double Beef Burger" data-ar="برجر لحم مزدوج">Double Beef Burger</h3>
+                        <span class="price">$9.47</span>
+                        <div class="add-to-cart">
+                            <button data-en="Add To cart" data-ar="أضف إلى السلة">Add To cart</button>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="image ">
+                        <img src="imgs/pizza.png" alt="">
+                        <h3 data-en="Pizza" data-ar="بيتزا">Pizza</h3>
+                        <span class="price">$10.99</span>
+                        <div class="add-to-cart">
+                            <button data-en="Add To cart" data-ar="أضف إلى السلة">Add To cart</button>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="image ">
+                        <img src="imgs/fried-chicken.png" alt="">
+                        <h3 data-en="Fried Chicken" data-ar="دجاج مقلي">Fride Chicken</h3>
+                        <span class="price">$13.45</span>
+                        <div class="add-to-cart">
+                            <button data-en="Add To cart" data-ar="أضف إلى السلة">Add To cart</button>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="image ">
+                        <img src="imgs/bg_removed_1793819072890.png" alt="">
+                        <h3 data-en="Chicken Roll" data-ar="لفافة دجاج">Chicken Roll</h3>
+                        <span class="price">$7.50</span>
+                        <div class="add-to-cart">
+                            <button data-en="Add To cart" data-ar="أضف إلى السلة">Add To cart</button>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="image ">
+                        <img src="imgs/sandwich.png" alt="">
+                        <h3 data-en="Sub Sandwich" data-ar="ساندويتش سوب">Sub Sandwitch</h3>
+                        <span class="price">$6.99</span>
+                        <div class="add-to-cart">
+                            <button data-en="Add To cart" data-ar="أضف إلى السلة">Add To cart</button>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="image ">
+                        <img src="imgs/lasagna.png" alt="">
+                        <h3 data-en="Chicken Lasagna" data-ar="لازانيا بالدجاج">Chicken Lasagna</h3>
+                        <span class="price">$16.45</span>
+                        <div class="add-to-cart">
+                            <button data-en="Add To cart" data-ar="أضف إلى السلة">Add To cart</button>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="image ">
+                        <img src="imgs/spaghetti.png" alt="">
+                        <h3 data-en="Italian Spaghetti" data-ar="سباغيتي إيطالية">italian Spagheti</h3>
+                        <span class="price">$7.45</span>
+                        <div class="add-to-cart">
+                            <button data-en="Add To cart" data-ar="أضف إلى السلة">Add To cart</button>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="image ">
+                        <img src="imgs/Spring Rolls.png" alt="">
+                        <h3 data-en="Spring Rolls" data-ar="لفائف الربيع">Spring Rolls</h3>
+                        <span class="price">$9.31</span>
+                        <div class="add-to-cart">
+                            <button data-en="Add To cart" data-ar="أضف إلى السلة">Add To cart</button>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="image ">
+                        <img src="imgs/crispy frice.png" alt="">
+                        <h3 data-en="Crispy Fries" data-ar="بطاطس مقرمشة">crispy frice</h3>
+                        <span class="price">$1</span>
+                        <div class="add-to-cart">
+                            <button data-en="Add To cart" data-ar="أضف إلى السلة">Add To cart</button>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            </div>
+
+        </section>
+
+        <!-- cart section -->
+         <div class="cart-drawer" id="cart-drawe">
+            <div class="cart-header">
+                <h2 data-en="Your cart" data-ar="سلتك">Your cart</h2>
+            </div>
+            <!-- this use afer when add item use js -->
+            <div class="cart-list">
+
+            </div>
+            <div class="cart-footer">
+                <div class="total-box">
+                    <h3 data-en="Total :" data-ar="الإجمالي:">Total :</h3>
+                    <h3 id="cart-total">0.0$</h3>
+                </div>
+
+                 <div class="cart-action">
+                        <button type="button" class="cart-button close-buuton" id="close-cart" data-en="Close cart" data-ar="إغلاق السلة">Close cart</button>
+                         <button type="button" class="cart-button check-buuton" id="checkout-cart" data-en="Check out" data-ar="إتمام الطلب">Check out</button>
+                    </div>
+                    
+            </div>
+         </div>
+
+        <section id="reviews" class="reviews-section">
+            <div class="wrapper p-top flex gap-3 ">
+
+                <div class="image-container">
+                    <img id="review-image" src="imgs/delivery-boy-with-phone.png" alt="Customer">
+                </div>
+
+                <div class="content">
+                    <h5 data-en="Our Reviews" data-ar="آراء العملاء">Our Reviews</h5>
+                    <h3 data-en="What they say?" data-ar="ماذا يقولون؟">What they say?</h3>
+
+                    <div class="review-details">
+                        <h4 id="review-name">Ahmed Ali</h4>
+                        <div id="review-stars">★★★★★</div>
+                        <p id="review-text">
+                            Foodie is the best. Besides the many delicious meals,
+                            the service is also very good, especially very fast
+                            delivery. I highly recommend Foodie to you.
+
+                        </p>
+                    </div>
+
+                    <div class="review-buttons">
+                        <button id="prev-btn">
+                            <i class="fa-solid fa-arrow-left"></i>
+                        </button>
+
+                        <button id="next-btn">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="app">
+            <div class="wrapper p-top">
+                <div id="about" class="app-container gap-3 margin flex">
+                    <div class="app-image">
+                        <img src="imgs/mobile-app.png" alt="app">
+                    </div>
+                    <div class="content">
+                        <h5 data-en="Our Application" data-ar="تطبيقنا">Our Application</h5>
+                        <h2 data-en="Simple Way To Order Your Food" data-ar="طريقة سهلة لطلب طعامك">Simple Way <br>To Order Your Food</h2>
+                        <p class="pra" data-en="Discover food wherever and whenever and get your food delivery quickly." data-ar="اكتشف الطعام أينما كنت واحصل على توصيل سريع.">Discover food wherever and whenever<br> and get your food delivery quickly.</p>
+                        <a  class="btn" data-en="Get the App" data-ar="حمّل التطبيق">Get the App</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="newsletter">
+            <div class="wrapper p-top">
+                <div class="title ">
+                    <h5 data-en="Subscribe" data-ar="اشترك معنا">Our Subscribe</h5>
+                    <h2 data-en="Subscribe To Our Newsletter" data-ar="اشترك في نشرتنا البريدية">Subscribe To Our Newsletter</h2>
+                    <p class="pra" data-en="Subscribe to our newsletter and enter your email below for daily updates." data-ar="اشترك في نشرتنا البريدية وأدخل بريدك الإلكتروني للحصول على آخر التحديثات.">We recommend you to subscribe our newspaper, drop your email below to get daily update about us.</p>
+                    <lable class="input-container ">
+                        <input type="email" name="email" id="email"><br>
+                        <a href="#" class="btn" data-en="Send message" data-ar="إرسال الرسالة">sent message</a>
+                </div>
+
+                </lable>
+            </div>
+        </section>
+    </main>
+    <!-- Footer  -->
+    <footer id="contacts">
+        <div class="footer-container">
+            <center>
+                <a href="#" class="logo">Foodie.</a><br>
+                <p data-en="©2026 Food Delivery | Designed by Ahmed Haider" data-ar="©2026 توصيل الطعام | صممه أحمد حيدر">©2026 Food Delivery | Designed by Ahmed Haider</p>
+            </center>
+        </div>
+    </footer>
+    
+    <!-- script js -->
+    <script src="script.js"></script>
+</body>
+
+</html>
