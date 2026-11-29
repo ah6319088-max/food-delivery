@@ -126,12 +126,13 @@ body[dir="rtl"] {
 
 body[dir="rtl"] .cart-drawer {
     right: auto;
-    left: -380px;
-    transition: left 0.3s ease-in-out;
+    left: 0;
+    transform: translateX(-100%);
 }
 
 body[dir="rtl"] .cart-drawer.open {
     left: 0;
+    transform: translateX(0);
 }
 
 body[dir="rtl"] .desktop-action,
@@ -345,7 +346,7 @@ body[dir="rtl"] .cart-icon .cart-value {
 .cart-drawer {
     position: fixed;
     top: 0px;
-    right: -380px;
+    right: 0;
     width: 360px;
     height: 125vh;
     max-width: 100%;
@@ -353,12 +354,15 @@ body[dir="rtl"] .cart-icon .cart-value {
     flex-direction: column;
     z-index: 999;
     background-color: var(--hint-yellow);
-    transition: right 0.3s ease-in-out;
+    transform: translateX(100%);
+    visibility: hidden;
+    transition: transform 0.3s ease-in-out, visibility 0.3s;
     box-shadow: -6px 0 20px rgba(33, 33, 33, 0.12);
 }
 
 .cart-drawer.open {
-    right: 0;
+    transform: translateX(0);
+    visibility: visible;
 }
 
 .cart-header {
@@ -785,14 +789,6 @@ input[type="email"]:focus {
         width: 100%;
         max-width: 100%;
         height: 100dvh;
-    }
-
-    body[dir="rtl"] .cart-drawer {
-        left: -100%;
-    }
-
-    body[dir="rtl"] .cart-drawer.open {
-        left: 0;
     }
 
     input[type="email"] {
